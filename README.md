@@ -63,8 +63,8 @@ Network Administrator and backend engineer managing a **self-hosted Kubernetes c
 
 ## Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Wenfuuu&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=32CD32&text_color=C9D1D9&icon_color=32CD32" />
+<img src="https://github-readme-stats-rho-rouge.vercel.app/api?username=Wenfuuu&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Wenfuuu&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=Wenfuuu&hide_border=true&theme=tokyonight" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wenfuuu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=32CD32&text_color=C9D1D9&langs_count=8&hide=html,css,makefile" />
+<img src="https://github-readme-stats-rho-rouge.vercel.app/api/top-langs/?username=Wenfuuu&layout=compact&hide_border=true&langs_count=8&hide=html,css,makefile&theme=tokyonight" />
