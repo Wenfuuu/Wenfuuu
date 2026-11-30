@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/bertrand-geraldo-tjahyadi-a9a5512a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:bertrand13022005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://bertrandtjahyadi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-32CD32?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://bertrandtjahyadi.com/"><img src="https://img.shields.io/badge/Portfolio-32CD32?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
 </div>
 
