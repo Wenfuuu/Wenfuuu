@@ -4,8 +4,8 @@
 
 **Platform / DevOps Engineer** • Backend Engineer • AI Researcher
 
-<a href="https://www.linkedin.com/in/bertrand-geraldo-tjahyadi-a9a5512a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:bertrand13022005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bertrand-tjahyadi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:bertrand.tjahyadi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://bertrandtjahyadi.com/"><img src="https://img.shields.io/badge/Portfolio-32CD32?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
 </div>
@@ -73,7 +73,7 @@ Network Administrator and backend engineer managing a **self-hosted Kubernetes c
 
 <img src="https://streak-stats.demolab.com/?user=Wenfuuu&hide_border=true&theme=tokyonight" height="200" />
 
-<img src="https://github-readme-stats-liard-six-70.vercel.app/api?username=Wenfuuu&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" height="180" />
-<img src="https://github-readme-stats-liard-six-70.vercel.app/api/top-langs/?username=Wenfuuu&layout=compact&hide_border=true&langs_count=8&hide=html,css,makefile&theme=tokyonight" height="180" />
+<img src="https://github-readme-stats-inky-psi-43.vercel.app/api?username=Wenfuuu&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" height="180" />
+<img src="https://github-readme-stats-inky-psi-43.vercel.app/api/top-langs/?username=Wenfuuu&layout=compact&hide_border=true&langs_count=8&hide=html,css,makefile&theme=tokyonight" height="180" />
 
 </div>
